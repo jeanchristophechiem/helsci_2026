@@ -1,4 +1,4 @@
-#2026
+#2026 Jean-Christophe Chiem O2T
 library(survival)
 library(survminer)
 
