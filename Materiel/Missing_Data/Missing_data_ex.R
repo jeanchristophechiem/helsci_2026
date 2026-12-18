@@ -70,8 +70,8 @@ res= data.frame(
 # have a higher probability of dropout.
 
 p_missing <- plogis(
-  qlogis(0.20) +
-    0.08 * (data$month3 - mean(data$month3))
+  qlogis(0.4) +
+    0.15 * (data$month3 - mean(data$month3))
 )
 
 data$observed <- rbinom(
