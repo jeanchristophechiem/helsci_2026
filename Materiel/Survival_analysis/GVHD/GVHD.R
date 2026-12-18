@@ -17,9 +17,9 @@ library(haven)
 #***************************************************************
 #Read files
 #***************************************************************
-my_folder="/Users/jean-christophechiem/Documents/Helshi_jc/GVHD"
+my_folder="/Users/jean-christophechiem/Documents/helsci_2026/Materiel/Survival analysis/GVHD/data"
 setwd(my_folder)
-my_file="/Users/jean-christophechiem/Documents/Helshi_jc/GVHD/data/GVHD.Rda"
+my_file="GVHD.Rda"
 load(my_file) #chare le fichier qui contient une variable qui s'appelle a avec les données
 #renommer la variable a
 GVHD=a 

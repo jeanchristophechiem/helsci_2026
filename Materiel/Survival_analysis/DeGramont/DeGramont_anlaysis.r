@@ -1,5 +1,5 @@
 # Set working directory to the DeGramont folder
-setwd("/Users/jean-christophechiem/Documents/Helshi_jc/DeGramont")
+setwd("/Users/jean-christophechiem/Documents/helsci_2026/Materiel/Survival analysis/DeGramont")
 
 # Reset graphics parameters
 graphics.off()
